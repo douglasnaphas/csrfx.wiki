@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/34782493/difference-between-csrf-and-x-csrf-token (but why isn't it preflighted?)
