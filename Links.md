@@ -1,1 +1,2 @@
-https://stackoverflow.com/questions/34782493/difference-between-csrf-and-x-csrf-token (but why isn't it preflighted?)
+https://stackoverflow.com/questions/34782493/difference-between-csrf-and-x-csrf-token (but why isn't it preflighted?) <-- Answer: It is. When I thought it wasn't, it was because I was not making a cross-origin request.
+https://seclab.stanford.edu/websec/csrf/csrf.pdf
